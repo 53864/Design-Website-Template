@@ -1,0 +1,28 @@
+html {
+    box-sizing: border-box;
+    background-color: #505965;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+}
+nav {
+    display: flex;
+    flex-direction: row;
+}
+ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+ul li a {
+    color: white;
+    text-decoration: none;}
+.header {
+    display: flex;
+    flex-direction: row;
+    margin-top: 10%;
+    gap: 50px;
+    
+}
