@@ -2,7 +2,9 @@ html {
     box-sizing: border-box;
     background-color: #505965;
 }
-
+.logo {
+    background-image: url(images/basketball.webp);
+}
 header {
     display: flex;
     flex-direction: row;
