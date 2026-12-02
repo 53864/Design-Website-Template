@@ -2,29 +2,69 @@ html {
     box-sizing: border-box;
     background-color: #505965;
 }
+p {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h1 {
+    font-size: 40px;
+}
 .logo {
     background-image: url(images/basketball.webp);
 }
 header {
     display: flex;
     flex-direction: row;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: white;
 }
+    
 nav {
     display: flex;
     flex-direction: row;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: lighter;
+    margin-left: 40%;
 }
+
 ul {
     list-style: none;
     display: flex;
-    gap: 40px;
+    gap: 60px;
 }
 ul li a {
     color: white;
-    text-decoration: none;}
+    text-decoration: none;
+}
+.paragraph1 {
+    padding-top: 50px;
+}
 .header {
     display: flex;
     flex-direction: row;
     margin-top: 10%;
     gap: 50px;
+    padding-left: 30px;
     
+}
+.moreinfo a{
+    padding-top: 20px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    padding-left: 30px;
+
+}
+.section1 {
+    padding:30px;
+    background-color: #2d3137;
+    color: white;
+    margin-top: 25px;
+
+}
+.section2 {
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    padding-left: 50px;
+    padding-right: 50px;
 }
