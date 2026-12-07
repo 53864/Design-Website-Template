@@ -1,8 +1,14 @@
 * {
     box-sizing: border-box;
-    background-color: #505965;
+   
 }
-p {
+
+ body {
+    margin: 0;
+    padding: 0; 
+    background-color: #505965;
+ }
+ p {
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 h1 {
@@ -66,4 +72,91 @@ ul li a {
     text-align: center;
     padding-left: 50px;
     padding-right: 50px;
+}
+footer {
+    background-color: #363E47;
+    position: relative;
+}
+
+.container {
+    width: 900px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+.map {
+    height: 300px; 
+    background-image: url(images/map.svg);
+    background-repeat: none;
+    background-size: cover;
+}
+.contact-form {
+    background-color: #2b333d;
+    padding: 20px;
+    color: white;
+    display: flex; 
+    flex-direction: column;
+    width: 300px; 
+    position: relative;
+    margin-top: -180px;
+    margin-left: 20px;
+
+
+}
+.contact-form h3 {
+    margin: 0 0 10px;
+}
+.contact-form p {
+    margin: 0 0 10px;
+}
+.contact-form input,
+.contact-form textarea {
+    display: block;
+    background-color: #505965;
+    border: none;
+    border-radius: 5px;
+    padding: 6px 12px;
+    margin-bottom: 5px;
+   
+}
+.contact-form button {
+    background-color: white;
+    color:#505965 ;
+    border: none;
+    border-radius: 5px;
+    padding: 6px 12px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.contact-info {
+    color: white;
+    margin-left: 20px;
+
+}
+.contact-info a {
+    color: white;
+}
+.marker {
+    background: rgba(255,255,255, 0.5);
+    width: 60px;
+    height: 60px; 
+    border-radius: 60px;
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    position: absolute;
+    left: 50%;
+    top: 10%;
+    transform: translate(-50%, -50%)
+
+
+    
+
+}
+.marker-inner {
+    background-color: white;
+    width: 20px;
+    height: 20px; 
+    border-radius: 20px;
+
 }
