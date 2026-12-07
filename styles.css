@@ -1,4 +1,4 @@
-html {
+* {
     box-sizing: border-box;
     background-color: #505965;
 }
@@ -17,7 +17,6 @@ header {
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     color: white;
 }
-    
 nav {
     display: flex;
     flex-direction: row;
