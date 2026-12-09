@@ -79,7 +79,7 @@ footer {
 }
 
 .container {
-    width: 900px;
+    max-width: 900px;
     margin: 0 auto;
     padding: 10px;
 }
@@ -96,7 +96,7 @@ footer {
     color: white;
     display: flex; 
     flex-direction: column;
-    width: 300px; 
+    max-width: 300px; 
     position: relative;
     margin-top: -180px;
     margin-left: 20px;
@@ -159,4 +159,13 @@ footer {
     height: 20px; 
     border-radius: 20px;
 
+}
+
+@media(min-width: 900px) {
+    .map {
+        height:500px;
+    }
+    .contact-form {
+
+    }
 }
