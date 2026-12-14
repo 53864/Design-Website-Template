@@ -183,12 +183,20 @@ footer {
 }
 
 @media(min-width: 900px) {
-    header {
-        display: flex;
-        flex-direction: column;
-        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-        color: white;
+    header { 
+        position: absolute;
+        right: 20px;
+        bottom: 20px;
+        margin: 0;
     }
+    .hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 28px;
+    height: 20px;
+    cursor: pointer;
+  }
     nav {
       
         
