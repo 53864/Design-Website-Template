@@ -1,134 +1,381 @@
-<!DOCTYPE html>
+
+
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css">
-    <title>Design Website Template</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive dark editorial website template.">
+  <title>Design Website Template</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<header>
-    <div>
-    <div>
-        <img src="images/basketball.webp" alt="Logo Image" class="logo" >
-    </div>
-    <nav>
-        <ul>
-            <li><a href="fistlink">firstlink</a></li>
-            <li><a href="secondlink">secondlink</a></li>
-            <li><a href="thirdlink">thirdlink</a></li>
-            <li><a href="fourthlink">fourthlink</a></li>
-        </ul>
-    </nav>
-<div class="header">
-    <h1>Design Website Template</h1>
-<p class="paragraph1">Lorem ipsum dolor sit amet consectetur adipiscing elit officia eos. Ad occaecat tempor deserunt fugiat esse. Ullamco laborum commodo do vero incididunt ullamco. Consequat sed consequat at id commodo elit lorem sint, dignissimos ex adipiscing esse reprehenderit. Ut proident magna ex sit, in non pariatur cupidatat magna nulla velit.
-</p>
-</div>
-<div class="moreinfo">
-    <a href="More Info">More Info ></a>
-</div>
-</div>
-</header>
-<main>
-    <section class="section1">
-        <p>Lorem ipsum dolor sit amet</p>
-    </section>
-    <section>
-        <div class="container">
-         <div class="section2">
-        <h2>Lorem ipsum dolor sit amet consectetur adipiscing elit deserunt tempore. Laborum soluta ad fugiat sunt duis corrupti harum omnis dolorum sunt soluta. Est odio et sint et id velit do atque. Distinctio quo est laborum id temporibus. Quo illum tempore deserunt nostrud quos.</h2>
-    </div></div>
-    </section>
-    <section>
-        <div class="container">
-        </div>
-        <div class="circle"></div>
-        <div class="section3"></div>
-        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit deserunt tempore. Laborum soluta ad fugiat sunt duis corrupti harum omnis dolorum sunt soluta. Est odio et sint et id velit do atque. Distinctio quo est laborum id temporibus. Quo illum tempore deserunt nostrud quos.</p>
-    </section>
-    <section>
-        <div class="container"></div>
-    </section>
-    <section> 
-        <div class="container"></div>
-    </section>
-    <section>
-        <div class="container"></div>
-    </section>
-    <section>
-        <div class="container"></div>
-    </section>
-    <section>
-        <div class="container"></div>
-    </section>
-    <section>
-        <div class="container"></div>
-    </section>
+
 <body>
- 
-    <section> 
-        <div class="circle1"></div>
-        <p></p>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+
+      <a class="logo" href="#" aria-label="Logo home">
+          <img class="image-logo" src="images/basketball.webp" alt="logo">
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#features">First link</a>
+        <a href="#about">Second link</a>
+        <a href="#stories">Third link</a>
+        <a href="#gallery">Fourth link</a>
+        <a href="#contact">Fifth link</a>
+      </nav>
+
+      <details class="mobile-nav">
+        <summary aria-label="Open navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </summary>
+
+        <nav aria-label="Mobile navigation">
+          <a href="#features">First link</a>
+          <a href="#about">Second link</a>
+          <a href="#stories">Third link</a>
+          <a href="#gallery">Fourth link</a>
+          <a href="#contact">Fifth link</a>
+        </nav>
+      </details>
+
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero section-pad">
+
+      <div class="hero-copy">
+
+        <div>
+          <p class="eyebrow">DESIGN / DIGITAL</p>
+
+          <h1>
+            Design<br>
+            Website<br>
+            Template
+          </h1>
+
+          <a class="text-link" href="#about">
+            More info <span>›</span>
+          </a>
+        </div>
+
+        <p class="hero-intro">
+          From its medieval origins to the digital era,
+          learn everything there is to know about the ubiquitous.
+        </p>
+
+      </div>
+
+      <div class="hero-strip">
+        Lorem ipsum dolor sit amet
+      </div>
+
     </section>
-        <div clas></div>
-        
+
+    <section class="features section-pad" id="features">
+
+      <div class="section-intro">
+        <p>
+          There are many variations of passages of Lorem Ipsum
+          available, but the majority have suffered alteration
+          in form. Duis aute irure dolor in reprehenderit in
+          voluptate velit esse dolore eu fugiat nulla.
+        </p>
+      </div>
+
+      <div class="feature-grid">
+
+        <article class="feature">
+          <span class="feature-mark">●</span>
+          <h3>Feature one</h3>
+          <p>
+            There are many variations of passages of Lorem
+            Ipsum available, but the majority have suffered
+            alteration in form.
+          </p>
+        </article>
+
+        <article class="feature">
+          <span class="feature-mark">●</span>
+          <h3>Feature two</h3>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing
+            elit, sed do eiusmod tempor incididunt ut labore
+            et dolore magna aliqua.
+          </p>
+        </article>
+
+        <article class="feature">
+          <span class="feature-mark">●</span>
+          <h3>Feature three</h3>
+          <p>
+            There are many variations of passages of Lorem
+            Ipsum available, but the majority have suffered
+            alteration in form.
+          </p>
+        </article>
+
+      </div>
     </section>
+
+    <section class="split section-pad" id="about">
+
+      <div class="split-copy">
+
+        <p class="eyebrow">LOREM IPSUM</p>
+
+        <h2>
+          Lorem ipsum dolor sit, amet,
+          cons ectetuer adipiscing elit
+        </h2>
+
+        <p>
+          There are many variations of passages of Lorem Ipsum
+          available, but the majority have suffered alteration
+          in form.
+        </p>
+
+        <a class="button" href="#contact">Button</a>
+
+      </div>
+
+      <div class="image-placeholder">
+       <img class="image1"src="images/LayoutConverted.png" alt="">
+          
+
+      </div>
+
+    </section>
+
+    <section class="text-columns section-pad">
+
+      <h2>
+        Lorem ipsum is best suited to<br class="desktop-only">
+        keeping templates
+      </h2>
+
+      <div class="columns">
+
+        <p>
+          There are many variations of passages of Lorem Ipsum
+          available, but the majority have suffered alteration
+          in form. Duis aute irure dolor in reprehenderit in
+          voluptate velit esse cillum.
+        </p>
+
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing
+          elit, sed do eiusmod tempor incididunt ut labore et
+          dolore magna aliqua. There are many variations of
+          passages of Lorem Ipsum available.
+        </p>
+
+        <p>
+          There are many variations of passages of Lorem Ipsum
+          available, but the majority have suffered alteration
+          in form. Duis aute irure dolor in reprehenderit.
+        </p>
+
+      </div>
+    </section>
+
+    <section class="media-row section-pad" id="stories">
+
+      <div class="video-placeholder">
+        <img class="image2" src="images/Layout3 [Converted].png" alt="video-placeholder">
+
+      <div class="media-copy">
+
+        <p>
+          There are many variations of passages of Lorem Ipsum
+          available, but the majority have suffered alteration
+          in form.
+        </p>
+
+        <h3>Lorem ipsum dolor sit amet</h3>
+
+        <p>
+          There are many variations of passages of Lorem Ipsum
+          available, but the majority have suffered alteration.
+        </p>
+
+        <h3>There are many variations</h3>
+
+        <p>
+          Duis aute irure dolor in reprehenderit in voluptate
+          velit esse dolore eu fugiat nulla.
+        </p>
+
+      </div>
+    </section>
+
+    <section class="cards-section section-pad">
+
+      <h2>Headline Lorem Ipsum</h2>
+
+      <div class="card-grid">
+
+        <article class="info-card">
+          <p class="eyebrow">ONE LOREM</p>
+          <h3>One Lorem</h3>
+          <p>
+            There are many variations of passages of Lorem
+            Ipsum available.
+          </p>
+          <a href="#contact">More info ›</a>
+        </article>
+
+        <article class="info-card">
+          <p class="eyebrow">TWO LOREM</p>
+          <h3>Two Lorem</h3>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          </p>
+          <a href="#contact">More info ›</a>
+        </article>
+
+        <article class="info-card">
+          <p class="eyebrow">THREE LOREM</p>
+          <h3>Three Lorem</h3>
+          <p>
+            There are many variations of passages of Lorem
+            Ipsum available.
+          </p>
+          <a href="#contact">More info ›</a>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="callout section-pad">
+
+      <div class="small-image">
+        <span>▧</span>
+      </div>
+
+      <div>
+        <h2>Lorem Call to Action</h2>
+        <p>
+          There are many variations of passages of Lorem
+          Ipsum available.
+        </p>
+      </div>
+
+      <a class="button" href="#contact">Button</a>
+
+    </section>
+
+    <section class="gallery section-pad" id="gallery">
+
+      <div class="gallery-heading">
+
+        <div>
+          <p class="eyebrow">LOREM IPSUM</p>
+
+          <h2>
+            Lorem ipsum dolor sit amet,
+            consectetur adipiscing elit, sed diam
+          </h2>
+        </div>
+
+        <div class="gallery-arrows">
+          ‹ &nbsp; ›
+        </div>
+
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-tile"></div>
+        <div class="gallery-tile"></div>
+        <div class="gallery-tile"></div>
+      </div>
+
+    </section>
+
+  </main>
+  
+
+    <footer>
+
+        <div class="map">
+            <div class="marker">
+                <div class="marker-inner"></div>
+            </div>
+        </div>
+
+        <div class="container">
+
+            <form id="contact" class="contact-form">
+
+                <h3>Contact</h3>
+
+                <p>Please reach out to us</p>
+
+                <input
+                    type="text"
+                    placeholder="First and Last name"
+                    name="firstLastName"
+                    required
+                >
+
+                <input
+                    type="email"
+                    placeholder="Email"
+                    name="email"
+                    required
+                >
+
+                <textarea
+                    name="message"
+                    placeholder="Message"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Submit
+                </button>
+
+            </form>
+
+            <div class="contact-info">
+
+                <div class="details">
+
+                    <div class="address">
+                        <h3>Visit Us</h3>
+
+                        <address>
+                            123 Somewhere<br>
+                            Coeur d'Alene, ID 83814
+                        </address>
+                    </div>
+
+                    <div class="phone">
+                        <h3>Call Us</h3>
+
+                        <a href="tel:3088618888">
+                            (308)861-8888
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="Logo">
+                    LOGO
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
 
 </body>
-</main>
-<footer>  
-    <div class="map">
-        <div class="marker">
-            <div class="marker-inner">
-                
-            </div>
-        </div>
-    </div>
-    <div class="container">
-<form id="contanct" class="contact-form">
-        <h3>Contact</h3>
-    <p>Please reach out to us</p>
-    <input 
-        type="text"
-        placeholder="First and Last name" 
-        name="firstLastName" 
-        required
-        />
-    <input 
-         type="email"
-        placeholder="Email" 
-        name="email" 
-        required
-        />
-    <textarea name="message" placeholder="Message">
-    </textarea>
-    <button type="submit">
-        Submit
-    </button>
-    </form>
-    <div class="contact-info">
-        <div class="details">
-            <div class="address">
-                <h3>Visit us</h3>
-                <address>
-                    123 Somewhere <br>
-                    Coeur d' Alene, Id 83814
-                </address> 
-               
-
-            </div>
-            <div class="phone">
-                <h3>Call us</h3>
-                <a href="tel:3088618888"></a>
-
-            </div>
-
-        </div>
-        <div class=" Logo">
-            LOGO
-    </div>
-
-</div>
-
-</footer>
 </html>
