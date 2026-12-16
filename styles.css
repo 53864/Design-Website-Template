@@ -190,6 +190,11 @@ footer {
         color: white;
     }
     nav {
+        display: flex;
+        flex-direction: row;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        font-weight: lighter;
+        margin-left: 40%;
       
         
     }
